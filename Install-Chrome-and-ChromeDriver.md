@@ -1,5 +1,3 @@
-# Install Chrome and ChromeDriver
-
 ## 1. **Install Google Chrome**
 
 - Download and install [Google Chrome](https://www.google.com/chrome/).
